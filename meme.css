@@ -1,0 +1,167 @@
+     * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(120deg, #667eea, #764ba2);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .app {
+            width: 95%;
+            max-width: 1300px;
+            background: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            animation: fadeIn 1s ease;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(135deg, #1d2671, #c33764);
+            color: #fff;
+        }
+
+        .header h1 {
+            font-size: 34px;
+            font-weight: 700;
+        }
+
+        /* Layout */
+        .container {
+            display: flex;
+            gap: 30px;
+            padding: 30px;
+        }
+
+        /* Controls */
+        .controls {
+            width: 35%;
+            background: #f7f7f7;
+            padding: 25px;
+            border-radius: 15px;
+            animation: slideLeft 1s ease;
+        }
+
+        .controls h2 {
+            margin-bottom: 15px;
+        }
+
+        .controls label {
+            font-size: 14px;
+            font-weight: 600;
+            margin-top: 10px;
+            display: block;
+        }
+
+        .controls input {
+            width: 100%;
+            margin-top: 5px;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        .controls button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #ff416c, #ff4b2b);
+            color: #fff;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .controls button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(255, 75, 43, 0.4);
+        }
+
+        /* Preview */
+        .preview {
+            width: 65%;
+            background: #000;
+            border-radius: 15px;
+            padding: 15px;
+            position: relative;
+            animation: scaleUp 1s ease;
+        }
+
+        canvas {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .hint {
+            position: absolute;
+            bottom: 10px;
+            right: 15px;
+            color: #fff;
+            font-size: 12px;
+            opacity: 0.7;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background: #f1f1f1;
+            font-size: 13px;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes scaleUp {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .controls,
+            .preview {
+                width: 100%;
+            }
+        }

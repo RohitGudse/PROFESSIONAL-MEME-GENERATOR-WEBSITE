@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Meme Generator | Professional UI</title>
+<link rel="stylesheet" href="./meme.css">
+</head>
+
+<body>
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Professional Meme Generator</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+            rel="stylesheet">
+    </head>
+
+    <body>
+
+        <div class="app">
+
+            <!-- Header -->
+            <header class="header">
+                <h1>Meme Generator</h1>
+                <p>Create viral memes in seconds</p>
+            </header>
+
+            <!-- Content -->
+            <div class="container">
+
+                <!-- Left Controls -->
+                <div class="controls">
+                    <h2>Customize Meme</h2>
+
+                    <label>Upload Image</label>
+                    <input type="file" id="imageInput" accept="image/*">
+
+                    <label>Top Text</label>
+                    <input type="text" id="topText" placeholder="TOP TEXT">
+
+                    <label>Bottom Text</label>
+                    <input type="text" id="bottomText" placeholder="BOTTOM TEXT">
+
+                    <label>Font Size</label>
+                    <input type="range" id="fontSize" min="25" max="80" value="45">
+
+                    <label>Text Color</label>
+                    <input type="color" id="textColor" value="#ffffff">
+
+                    <button id="downloadBtn">Download Meme</button>
+                </div>
+
+                <!-- Meme Preview -->
+                <div class="preview">
+                    <canvas id="canvas"></canvas>
+                    <span class="hint">Drag text on image</span>
+                </div>
+
+            </div>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <p>© 2025 Meme Generator | Designed by Rohit</p>
+            </footer>
+
+        </div>
+
+ 
+    </body>
+
+    </html>
+
+
+    <script src="./meme.js">
+    </script>
+</body>
+
+</html>
